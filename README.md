@@ -1,1 +1,1 @@
-# studmed-
+# studmed
